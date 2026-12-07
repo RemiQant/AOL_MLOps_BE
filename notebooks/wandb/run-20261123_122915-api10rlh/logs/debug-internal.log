@@ -1,0 +1,24 @@
+{"time":"2026-11-23T12:29:15.3142731+07:00","level":"INFO","msg":"wandb-core"}
+{"time":"2026-11-23T12:29:15.3148011+07:00","level":"INFO","msg":"stream: starting","core version":"0.31.0"}
+{"time":"2026-11-23T12:29:15.3158755+07:00","level":"INFO","msg":"stream: created new stream","id":"api10rlh"}
+{"time":"2026-11-23T12:29:15.3158755+07:00","level":"INFO","msg":"handler: started"}
+{"time":"2026-11-23T12:29:15.3169226+07:00","level":"INFO","msg":"stream: started"}
+{"time":"2026-11-23T12:29:15.3169226+07:00","level":"INFO","msg":"sender: started"}
+{"time":"2026-11-23T12:29:15.3169226+07:00","level":"INFO","msg":"writer: started","stream_id":"api10rlh"}
+{"time":"2026-11-23T12:29:16.9709283+07:00","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":0,"events_lines":1}
+{"time":"2026-11-23T12:29:17.4409497+07:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-23T12:29:31.9710895+07:00","level":"INFO","msg":"filestream: sending request","total_files":3,"history_offset":0,"history_lines":260,"events_offset":1,"events_lines":1,"uploaded_len":2}
+{"time":"2026-11-23T12:29:33.6059031+07:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-23T12:29:46.9719812+07:00","level":"INFO","msg":"filestream: sending request","total_files":3,"history_offset":260,"history_lines":269,"events_offset":2,"events_lines":1}
+{"time":"2026-11-23T12:29:50.3352513+07:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-23T12:30:01.9710255+07:00","level":"INFO","msg":"filestream: sending request","total_files":3,"history_offset":529,"history_lines":273,"events_offset":3,"events_lines":1}
+{"time":"2026-11-23T12:30:02.8728476+07:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-23T12:30:08.2153717+07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-11-23T12:30:08.2158793+07:00","level":"INFO","msg":"filestream: sending request","total_files":2,"history_offset":802,"history_lines":69,"uploaded_len":2,"complete":true,"exit_code":0}
+{"time":"2026-11-23T12:30:08.7967083+07:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-23T12:30:08.7988015+07:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-11-23T12:30:08.805445+07:00","level":"INFO","msg":"stream: finishing up"}
+{"time":"2026-11-23T12:30:08.805445+07:00","level":"INFO","msg":"handler: closed"}
+{"time":"2026-11-23T12:30:08.805445+07:00","level":"INFO","msg":"sender: closed"}
+{"time":"2026-11-23T12:30:08.805445+07:00","level":"INFO","msg":"stream: all finished"}
+{"time":"2026-11-23T12:30:10.8059884+07:00","level":"ERROR","msg":"stream: failed to shut down analytics","error":"shutdown errors: [context deadline exceeded]"}

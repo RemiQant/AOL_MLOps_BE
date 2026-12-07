@@ -1,0 +1,176 @@
+_wandb:
+    value:
+        cli_version: 0.31.0
+        e:
+            01a206ea-6652-77cb-9905-1ca1c86d4345:
+                codePath: c:\Users\leona\OneDrive\Documents\Kuliah 2025-2029\aol-mlops\notebooks\main.ipynb
+                codePathLocal: main.ipynb
+                email: alvingunawansutanto@gmail.com
+                executable: c:\Users\leona\OneDrive\Documents\Kuliah 2025-2029\aol-mlops\mlops_venv\Scripts\python.exe
+                git:
+                    commit: 9e0a425113a5b720ddcd1afc781e7d05358a034f
+                    remote: https://github.com/RemiQant/AOL_MLOps_BE.git
+                host: Alvin-Laptop
+                os: Windows-10-10.0.26300-SP0
+                program: c:\Users\leona\OneDrive\Documents\Kuliah 2025-2029\aol-mlops\notebooks\main.ipynb
+                python: CPython 3.11.9
+                root: c:\Users\leona\OneDrive\Documents\Kuliah 2025-2029\aol-mlops\notebooks
+                startedAt: "2026-11-23T05:39:14.631485Z"
+                writerId: 01a206ea-6652-77cb-9905-1ca1c86d4345
+        m: []
+        python_version: 3.11.9
+        t:
+            "1":
+                - 1
+                - 5
+                - 8
+                - 9
+                - 35
+                - 53
+                - 89
+                - 103
+                - 105
+            "2":
+                - 1
+                - 5
+                - 8
+                - 9
+                - 35
+                - 53
+                - 89
+                - 103
+                - 105
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.11.9
+            "5": 0.31.0
+            "8":
+                - 1
+                - 3
+            "12": 0.31.0
+            "13": windows-amd64
+add_relative_index:
+    value: false
+dropout:
+    value: 0.08948987099820772
+feed_forward:
+    value: GatedResidualNetwork
+full_attention:
+    value: false
+hidden_continuous_size:
+    value: 8
+hidden_size:
+    value: 8
+input_chunk_length:
+    value: 60
+likelihood:
+    value: null
+lr:
+    value: 0.0028623413405672576
+lr_scheduler_cls:
+    value: null
+lr_scheduler_kwargs:
+    value: null
+lstm_layers:
+    value: 2
+model:
+    value: tft
+n_epochs:
+    value: 30
+norm_type:
+    value: LayerNorm
+num_attention_heads:
+    value: 4
+num_static_components:
+    value: 0
+optimizer_cls:
+    value: Adam
+optimizer_kwargs:
+    value:
+        lr: 0.0028623413405672576
+output_chunk_length:
+    value: 1
+output_chunk_shift:
+    value: 0
+output_dim:
+    value:
+        - 1
+        - 1
+skip_interpolation:
+    value: false
+sweep_id:
+    value: a22few85
+test_days:
+    value: 180
+train_sample_shape:
+    value:
+        future_covariates:
+            - 1
+            - 3
+        future_target:
+            - 1
+            - 1
+        historic_future_covariates:
+            - 60
+            - 3
+        past_covariates:
+            - 60
+            - 5
+        past_target:
+            - 60
+            - 1
+        static_covariates: null
+use_reversible_instance_norm:
+    value: false
+variables_meta:
+    value:
+        input:
+            future_covariate:
+                - future_covariate_0
+                - future_covariate_1
+                - future_covariate_2
+            future_target:
+                - target_0
+            historic_future_covariate:
+                - future_covariate_0
+                - future_covariate_1
+                - future_covariate_2
+            past_covariate:
+                - past_covariate_0
+                - past_covariate_1
+                - past_covariate_2
+                - past_covariate_3
+                - past_covariate_4
+            past_target:
+                - target_0
+        model_config:
+            categorical_input: []
+            reals_input:
+                - target_0
+                - past_covariate_0
+                - past_covariate_1
+                - past_covariate_2
+                - past_covariate_3
+                - past_covariate_4
+                - future_covariate_0
+                - future_covariate_1
+                - future_covariate_2
+            static_input: []
+            static_input_categorical: []
+            static_input_numeric: []
+            time_varying_decoder_input:
+                - future_covariate_0
+                - future_covariate_1
+                - future_covariate_2
+            time_varying_encoder_input:
+                - target_0
+                - past_covariate_0
+                - past_covariate_1
+                - past_covariate_2
+                - past_covariate_3
+                - past_covariate_4
+                - future_covariate_0
+                - future_covariate_1
+                - future_covariate_2

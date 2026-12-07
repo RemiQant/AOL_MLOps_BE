@@ -1,0 +1,118 @@
+_wandb:
+    value:
+        cli_version: 0.31.0
+        e:
+            01a206ea-4bb9-726e-bda6-51fb76bf2433:
+                codePath: c:\Users\leona\OneDrive\Documents\Kuliah 2025-2029\aol-mlops\notebooks\main.ipynb
+                codePathLocal: main.ipynb
+                email: alvingunawansutanto@gmail.com
+                executable: c:\Users\leona\OneDrive\Documents\Kuliah 2025-2029\aol-mlops\mlops_venv\Scripts\python.exe
+                git:
+                    commit: 9e0a425113a5b720ddcd1afc781e7d05358a034f
+                    remote: https://github.com/RemiQant/AOL_MLOps_BE.git
+                host: Alvin-Laptop
+                os: Windows-10-10.0.26300-SP0
+                program: c:\Users\leona\OneDrive\Documents\Kuliah 2025-2029\aol-mlops\notebooks\main.ipynb
+                python: CPython 3.11.9
+                root: c:\Users\leona\OneDrive\Documents\Kuliah 2025-2029\aol-mlops\notebooks
+                startedAt: "2026-11-23T05:39:07.821426Z"
+                writerId: 01a206ea-4bb9-726e-bda6-51fb76bf2433
+        m: []
+        python_version: 3.11.9
+        t:
+            "1":
+                - 1
+                - 5
+                - 8
+                - 9
+                - 35
+                - 53
+                - 89
+                - 103
+                - 105
+            "2":
+                - 1
+                - 5
+                - 8
+                - 9
+                - 35
+                - 53
+                - 89
+                - 103
+                - 105
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.11.9
+            "5": 0.31.0
+            "8":
+                - 1
+                - 3
+            "12": 0.31.0
+            "13": windows-amd64
+activation:
+    value: ReLU
+dropout:
+    value: 0.11761512352712028
+future_cov_dim:
+    value: 0
+hidden_dim:
+    value: 16
+input_chunk_length:
+    value: 60
+input_size:
+    value: 6
+likelihood:
+    value: null
+lr:
+    value: 0.002632502925260676
+lr_scheduler_cls:
+    value: null
+lr_scheduler_kwargs:
+    value: null
+model:
+    value: lstm
+n_epochs:
+    value: 30
+n_rnn_layers:
+    value: 2
+name:
+    value: LSTM
+nr_params:
+    value: 1
+num_layers:
+    value: 2
+num_layers_out_fc:
+    value: []
+optimizer_cls:
+    value: Adam
+optimizer_kwargs:
+    value:
+        lr: 0.002632502925260676
+output_chunk_length:
+    value: 1
+output_chunk_shift:
+    value: 0
+sweep_id:
+    value: sq40gt9w
+target_size:
+    value: 1
+test_days:
+    value: 180
+train_sample_shape:
+    value:
+        future_covariates: null
+        future_target:
+            - 1
+            - 1
+        historic_future_covariates: null
+        past_covariates:
+            - 60
+            - 5
+        past_target:
+            - 60
+            - 1
+        static_covariates: null
+use_reversible_instance_norm:
+    value: false

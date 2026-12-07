@@ -1,0 +1,16 @@
+wandb_version: 1
+
+dropout:
+  value: 0.054663962284069154
+hidden_size:
+  value: 16
+input_chunk_length:
+  value: 30
+lr:
+  value: 0.00020148955172163513
+lstm_layers:
+  value: 2
+n_epochs:
+  value: 10
+num_attention_heads:
+  value: 2

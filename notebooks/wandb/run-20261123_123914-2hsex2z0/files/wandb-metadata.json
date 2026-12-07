@@ -1,0 +1,17 @@
+{
+  "os":  "Windows-10-10.0.26300-SP0",
+  "python":  "CPython 3.11.9",
+  "startedAt":  "2026-11-23T05:39:14.631485Z",
+  "program":  "c:\\Users\\leona\\OneDrive\\Documents\\Kuliah 2025-2029\\aol-mlops\\notebooks\\main.ipynb",
+  "codePath":  "c:\\Users\\leona\\OneDrive\\Documents\\Kuliah 2025-2029\\aol-mlops\\notebooks\\main.ipynb",
+  "codePathLocal":  "main.ipynb",
+  "git":  {
+    "remote":  "https://github.com/RemiQant/AOL_MLOps_BE.git",
+    "commit":  "9e0a425113a5b720ddcd1afc781e7d05358a034f"
+  },
+  "email":  "alvingunawansutanto@gmail.com",
+  "root":  "c:\\Users\\leona\\OneDrive\\Documents\\Kuliah 2025-2029\\aol-mlops\\notebooks",
+  "host":  "Alvin-Laptop",
+  "executable":  "c:\\Users\\leona\\OneDrive\\Documents\\Kuliah 2025-2029\\aol-mlops\\mlops_venv\\Scripts\\python.exe",
+  "writerId":  "01a206ea-6652-77cb-9905-1ca1c86d4345"
+}

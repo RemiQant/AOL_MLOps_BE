@@ -1,0 +1,33 @@
+2026-11-23 12:26:43,361 INFO    Thread-135 (_run_job):20864 [wandb_setup.py:_flush():81] Current SDK version is 0.31.0
+2026-11-23 12:26:43,361 INFO    Thread-135 (_run_job):20864 [wandb_setup.py:_flush():81] Configure stats pid to 20864
+2026-11-23 12:26:43,361 INFO    Thread-135 (_run_job):20864 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-11-23 12:26:43,361 INFO    Thread-135 (_run_job):20864 [wandb_init.py:setup_run_log_directory():740] Logging user logs to c:\Users\leona\OneDrive\Documents\Kuliah 2025-2029\aol-mlops\notebooks\wandb\run-20261123_122643-fsguu5xq\logs\debug.log
+2026-11-23 12:26:43,361 INFO    Thread-135 (_run_job):20864 [wandb_init.py:setup_run_log_directory():741] Logging internal logs to c:\Users\leona\OneDrive\Documents\Kuliah 2025-2029\aol-mlops\notebooks\wandb\run-20261123_122643-fsguu5xq\logs\debug-internal.log
+2026-11-23 12:26:43,363 INFO    Thread-135 (_run_job):20864 [wandb_init.py:monkeypatch_ipython():659] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x0000015EB5D37110>
+2026-11-23 12:26:43,363 INFO    Thread-135 (_run_job):20864 [wandb_init.py:init():784] calling init triggers
+2026-11-23 12:26:43,363 INFO    Thread-135 (_run_job):20864 [wandb_init.py:init():789] wandb.init called with sweep_config: {'dropout': 0.11761512352712028, 'hidden_dim': 16, 'input_chunk_length': 60, 'lr': 0.002632502925260676, 'n_epochs': 30, 'n_rnn_layers': 2}
+config: {'_wandb': {}}
+2026-11-23 12:26:43,363 INFO    Thread-135 (_run_job):20864 [wandb_init.py:init():832] starting backend
+2026-11-23 12:26:43,363 INFO    Thread-135 (_run_job):20864 [wandb_init.py:init():847] sending inform_init request
+2026-11-23 12:26:43,418 INFO    Thread-135 (_run_job):20864 [wandb_init.py:init():852] backend started and connected
+2026-11-23 12:26:43,423 INFO    Thread-135 (_run_job):20864 [wandb_run.py:_config_callback():1280] config_cb None None {'dropout': 0.11761512352712028, 'hidden_dim': 16, 'input_chunk_length': 60, 'lr': 0.002632502925260676, 'n_epochs': 30, 'n_rnn_layers': 2}
+2026-11-23 12:26:43,425 INFO    Thread-135 (_run_job):20864 [wandb_run.py:_label_probe_notebook():1210] probe notebook
+2026-11-23 12:26:43,428 INFO    Thread-135 (_run_job):20864 [wandb_run.py:_label_probe_notebook():1220] Unable to probe notebook: 'charmap' codec can't decode byte 0x81 in position 347162: character maps to <undefined>
+2026-11-23 12:26:43,428 INFO    Thread-135 (_run_job):20864 [wandb_init.py:init():922] updated telemetry
+2026-11-23 12:26:43,567 INFO    Thread-135 (_run_job):20864 [wandb_init.py:init():940] communicating run to backend with 90.0 second timeout
+2026-11-23 12:26:44,670 INFO    Thread-135 (_run_job):20864 [wandb_init.py:init():977] starting run threads in backend
+2026-11-23 12:26:45,020 INFO    Thread-135 (_run_job):20864 [wandb_run.py:_console_start():2528] atexit reg
+2026-11-23 12:26:45,021 INFO    Thread-135 (_run_job):20864 [wandb_run.py:_redirect():2378] redirect: wrap_raw
+2026-11-23 12:26:45,021 INFO    Thread-135 (_run_job):20864 [wandb_run.py:_redirect():2447] Wrapping output streams.
+2026-11-23 12:26:45,021 INFO    Thread-135 (_run_job):20864 [wandb_run.py:_redirect():2470] Redirects installed.
+2026-11-23 12:26:45,022 INFO    Thread-135 (_run_job):20864 [wandb_init.py:init():1015] run started, returning control to user process
+2026-11-23 12:26:45,074 INFO    Thread-135 (_run_job):20864 [wandb_run.py:_config_callback():1280] config_cb None None {'output_chunk_length': 1, 'output_chunk_shift': 0, 'train_sample_shape': {'past_target': [60, 1], 'past_covariates': [60, 5], 'historic_future_covariates': None, 'future_covariates': None, 'static_covariates': None, 'future_target': [1, 1]}, 'likelihood': None, 'optimizer_cls': 'Adam', 'optimizer_kwargs': {'lr': 0.002632502925260676}, 'lr_scheduler_cls': None, 'lr_scheduler_kwargs': None, 'use_reversible_instance_norm': False, 'input_size': 6, 'future_cov_dim': 0, 'num_layers': 2, 'target_size': 1, 'nr_params': 1, 'num_layers_out_fc': [], 'activation': 'ReLU', 'name': 'LSTM'}
+2026-11-23 12:26:52,135 INFO    Thread-135 (_run_job):20864 [wandb_run.py:_config_callback():1280] config_cb None None {'output_chunk_length': 1, 'output_chunk_shift': 0, 'train_sample_shape': {'past_target': [60, 1], 'past_covariates': [60, 5], 'historic_future_covariates': None, 'future_covariates': None, 'static_covariates': None, 'future_target': [1, 1]}, 'likelihood': None, 'optimizer_cls': 'Adam', 'optimizer_kwargs': {'lr': 0.002632502925260676}, 'lr_scheduler_cls': None, 'lr_scheduler_kwargs': None, 'use_reversible_instance_norm': False, 'input_size': 6, 'future_cov_dim': 0, 'num_layers': 2, 'target_size': 1, 'nr_params': 1, 'num_layers_out_fc': [], 'activation': 'ReLU', 'name': 'LSTM'}
+2026-11-23 12:26:52,163 INFO    Thread-135 (_run_job):20864 [wandb_run.py:_finish():2300] finishing run alvingunawansutanto-binus-university/pm25-jakarta/fsguu5xq
+2026-11-23 12:26:52,164 INFO    Thread-135 (_run_job):20864 [jupyter.py:save_history():441] not saving jupyter history
+2026-11-23 12:26:52,164 INFO    Thread-135 (_run_job):20864 [jupyter.py:save_ipynb():368] not saving jupyter notebook
+2026-11-23 12:26:52,164 INFO    Thread-135 (_run_job):20864 [wandb_init.py:_jupyter_teardown():638] cleaning up jupyter logic
+2026-11-23 12:26:52,164 INFO    Thread-135 (_run_job):20864 [wandb_run.py:_atexit_cleanup():2495] got exitcode: 0
+2026-11-23 12:26:52,164 INFO    Thread-135 (_run_job):20864 [wandb_run.py:_restore():2477] restore
+2026-11-23 12:26:52,164 INFO    Thread-135 (_run_job):20864 [wandb_run.py:_restore():2483] restore done
+2026-11-23 12:26:55,739 INFO    Thread-135 (_run_job):20864 [wandb_run.py:_footer_sync_info():3908] logging synced files

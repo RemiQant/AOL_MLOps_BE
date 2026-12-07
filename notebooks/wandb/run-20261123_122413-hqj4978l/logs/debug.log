@@ -1,0 +1,29 @@
+2026-11-23 12:24:13,269 INFO    MainThread:20864 [wandb_init.py:setup_run_log_directory():740] Logging user logs to c:\Users\leona\OneDrive\Documents\Kuliah 2025-2029\aol-mlops\notebooks\wandb\run-20261123_122413-hqj4978l\logs\debug.log
+2026-11-23 12:24:13,269 INFO    MainThread:20864 [wandb_init.py:setup_run_log_directory():741] Logging internal logs to c:\Users\leona\OneDrive\Documents\Kuliah 2025-2029\aol-mlops\notebooks\wandb\run-20261123_122413-hqj4978l\logs\debug-internal.log
+2026-11-23 12:24:13,270 INFO    MainThread:20864 [wandb_init.py:monkeypatch_ipython():659] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x0000015EB29FF110>
+2026-11-23 12:24:13,270 INFO    MainThread:20864 [wandb_init.py:init():784] calling init triggers
+2026-11-23 12:24:13,276 INFO    MainThread:20864 [wandb_init.py:init():789] wandb.init called with sweep_config: {}
+config: {'input_chunk_length': 30, 'hidden_dim': 16, 'n_rnn_layers': 1, 'dropout': 0.1, 'lr': 0.001, 'n_epochs': 2, '_wandb': {}}
+2026-11-23 12:24:13,276 INFO    MainThread:20864 [wandb_init.py:init():832] starting backend
+2026-11-23 12:24:13,276 INFO    MainThread:20864 [wandb_init.py:init():847] sending inform_init request
+2026-11-23 12:24:13,283 INFO    MainThread:20864 [wandb_init.py:init():852] backend started and connected
+2026-11-23 12:24:13,286 INFO    MainThread:20864 [wandb_run.py:_label_probe_notebook():1210] probe notebook
+2026-11-23 12:24:13,287 INFO    MainThread:20864 [wandb_run.py:_label_probe_notebook():1220] Unable to probe notebook: 'charmap' codec can't decode byte 0x81 in position 347162: character maps to <undefined>
+2026-11-23 12:24:13,288 INFO    MainThread:20864 [wandb_init.py:init():922] updated telemetry
+2026-11-23 12:24:13,388 INFO    MainThread:20864 [wandb_init.py:init():940] communicating run to backend with 90.0 second timeout
+2026-11-23 12:24:14,360 INFO    MainThread:20864 [wandb_init.py:init():977] starting run threads in backend
+2026-11-23 12:24:14,640 INFO    MainThread:20864 [wandb_run.py:_console_start():2528] atexit reg
+2026-11-23 12:24:14,641 INFO    MainThread:20864 [wandb_run.py:_redirect():2378] redirect: wrap_raw
+2026-11-23 12:24:14,641 INFO    MainThread:20864 [wandb_run.py:_redirect():2447] Wrapping output streams.
+2026-11-23 12:24:14,641 INFO    MainThread:20864 [wandb_run.py:_redirect():2470] Redirects installed.
+2026-11-23 12:24:14,642 INFO    MainThread:20864 [wandb_init.py:init():1015] run started, returning control to user process
+2026-11-23 12:24:14,709 INFO    MainThread:20864 [wandb_run.py:_config_callback():1280] config_cb None None {'input_chunk_length': 30, 'output_chunk_length': 1, 'output_chunk_shift': 0, 'train_sample_shape': {'past_target': [30, 1], 'past_covariates': [30, 5], 'historic_future_covariates': None, 'future_covariates': None, 'static_covariates': None, 'future_target': [1, 1]}, 'likelihood': None, 'optimizer_cls': 'Adam', 'optimizer_kwargs': {'lr': 0.001}, 'lr_scheduler_cls': None, 'lr_scheduler_kwargs': None, 'use_reversible_instance_norm': False, 'input_size': 6, 'hidden_dim': 16, 'future_cov_dim': 0, 'num_layers': 1, 'target_size': 1, 'nr_params': 1, 'num_layers_out_fc': [], 'dropout': 0.1, 'activation': 'ReLU', 'name': 'LSTM'}
+2026-11-23 12:24:15,084 INFO    MainThread:20864 [wandb_run.py:_config_callback():1280] config_cb None None {'input_chunk_length': 30, 'output_chunk_length': 1, 'output_chunk_shift': 0, 'train_sample_shape': {'past_target': [30, 1], 'past_covariates': [30, 5], 'historic_future_covariates': None, 'future_covariates': None, 'static_covariates': None, 'future_target': [1, 1]}, 'likelihood': None, 'optimizer_cls': 'Adam', 'optimizer_kwargs': {'lr': 0.001}, 'lr_scheduler_cls': None, 'lr_scheduler_kwargs': None, 'use_reversible_instance_norm': False, 'input_size': 6, 'hidden_dim': 16, 'future_cov_dim': 0, 'num_layers': 1, 'target_size': 1, 'nr_params': 1, 'num_layers_out_fc': [], 'dropout': 0.1, 'activation': 'ReLU', 'name': 'LSTM'}
+2026-11-23 12:24:15,108 INFO    MainThread:20864 [wandb_run.py:_finish():2300] finishing run alvingunawansutanto-binus-university/pm25-jakarta/hqj4978l
+2026-11-23 12:24:15,108 INFO    MainThread:20864 [jupyter.py:save_history():441] not saving jupyter history
+2026-11-23 12:24:15,108 INFO    MainThread:20864 [jupyter.py:save_ipynb():368] not saving jupyter notebook
+2026-11-23 12:24:15,109 INFO    MainThread:20864 [wandb_init.py:_jupyter_teardown():638] cleaning up jupyter logic
+2026-11-23 12:24:15,109 INFO    MainThread:20864 [wandb_run.py:_atexit_cleanup():2495] got exitcode: 0
+2026-11-23 12:24:15,109 INFO    MainThread:20864 [wandb_run.py:_restore():2477] restore
+2026-11-23 12:24:15,109 INFO    MainThread:20864 [wandb_run.py:_restore():2483] restore done
+2026-11-23 12:24:17,210 INFO    MainThread:20864 [wandb_run.py:_footer_sync_info():3908] logging synced files

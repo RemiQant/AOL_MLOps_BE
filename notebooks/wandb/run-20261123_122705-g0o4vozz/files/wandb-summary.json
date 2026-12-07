@@ -1,0 +1,1 @@
+{"_wandb":{"runtime":8},"val_mae":15.848096012539335,"trainer/global_step":839,"_runtime":8,"_step":870,"_timestamp":1.7954116361346831e+09,"val_loss":0.021369891241192818,"val_rmse":19.312183189970536,"epoch":29,"train_loss":0.017404939979314804}

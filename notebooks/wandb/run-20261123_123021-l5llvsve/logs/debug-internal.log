@@ -1,0 +1,22 @@
+{"time":"2026-11-23T12:30:21.734776+07:00","level":"INFO","msg":"wandb-core"}
+{"time":"2026-11-23T12:30:21.7353051+07:00","level":"INFO","msg":"stream: starting","core version":"0.31.0"}
+{"time":"2026-11-23T12:30:21.7369387+07:00","level":"INFO","msg":"stream: created new stream","id":"l5llvsve"}
+{"time":"2026-11-23T12:30:21.7373003+07:00","level":"INFO","msg":"handler: started"}
+{"time":"2026-11-23T12:30:21.7389564+07:00","level":"INFO","msg":"stream: started"}
+{"time":"2026-11-23T12:30:21.7389564+07:00","level":"INFO","msg":"writer: started","stream_id":"l5llvsve"}
+{"time":"2026-11-23T12:30:21.7389564+07:00","level":"INFO","msg":"sender: started"}
+{"time":"2026-11-23T12:30:23.8132638+07:00","level":"INFO","msg":"filestream: sending request","total_files":1,"events_offset":0,"events_lines":1}
+{"time":"2026-11-23T12:30:25.4024508+07:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-23T12:30:38.8139349+07:00","level":"INFO","msg":"filestream: sending request","total_files":3,"history_offset":0,"history_lines":245,"events_offset":1,"events_lines":1}
+{"time":"2026-11-23T12:30:57.0505207+07:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-23T12:30:57.0505207+07:00","level":"INFO","msg":"filestream: sending request","total_files":2,"history_offset":245,"history_lines":56,"uploaded_len":3}
+{"time":"2026-11-23T12:30:59.9568955+07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-11-23T12:30:59.9585039+07:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-23T12:30:59.9585039+07:00","level":"INFO","msg":"filestream: sending request","total_files":0,"uploaded_len":1,"complete":true,"exit_code":0}
+{"time":"2026-11-23T12:31:01.9506034+07:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-11-23T12:31:01.9528141+07:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-11-23T12:31:01.9597406+07:00","level":"INFO","msg":"stream: finishing up"}
+{"time":"2026-11-23T12:31:01.9597406+07:00","level":"INFO","msg":"handler: closed"}
+{"time":"2026-11-23T12:31:01.9597406+07:00","level":"INFO","msg":"sender: closed"}
+{"time":"2026-11-23T12:31:01.9597406+07:00","level":"INFO","msg":"stream: all finished"}
+{"time":"2026-11-23T12:31:03.9600496+07:00","level":"ERROR","msg":"stream: failed to shut down analytics","error":"shutdown errors: [context deadline exceeded]"}
