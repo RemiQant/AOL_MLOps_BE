@@ -1,9 +1,33 @@
 # allowlist: hanya file yang dibutuhkan API yang masuk build context
 *
+
 !requirements-api.txt
-!src/
-!api/
+
+!src
+!src/**
+!api
+!api/**
+
+# buka parent dulu, tutup isinya, lalu buka satu file yang dibutuhkan
+!data
+data/*
+!data/dataset
+data/dataset/*
 !data/dataset/air_quality_historical.csv
+
+!notebooks
+notebooks/*
+!notebooks/models
+notebooks/models/*
 !notebooks/models/model.joblib
 !notebooks/models/comparison.json
+
+# tetap dikecualikan walau berada di dalam folder yang dibuka
 **/__pycache__
+**/*.py[cod]
+**/.ipynb_checkpoints
+**/*.ipynb
+**/.env
+**/.env.*
+**/.venv
+**/venv
